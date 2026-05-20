@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "960546795852",
+    "project_id": "quizsituationsmdicalesmoghazi",
+    "storage_bucket": "quizsituationsmdicalesmoghazi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:960546795852:android:d8f9ef3c24451801b95fe9",
+        "android_client_info": {
+          "package_name": "com.example.quizsituationsmdicales_moghazi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZ5iSJ63GftBmEVjabg1YtVFc9d9LbJo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
